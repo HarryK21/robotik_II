@@ -23,6 +23,25 @@ def generate_launch_description():
     rviz_config_file = LaunchConfiguration('rviz_config_file')
     use_rviz = LaunchConfiguration('use_rviz')
 
+    #Rviz Einstellungen
+    default_rviz_config_path = os.path.join(pkg_share, 'rviz', 'rviz_nav2.rviz')
+
+    # Launch-Argument deklarieren (analog zu robot_nav.launch.py)
+    rviz_config_arg = DeclareLaunchArgument(
+        name='rviz_config_file',
+        default_value=default_rviz_config_path,
+        description='Pfad zur benutzerdefinierten RViz-Konfigurationsdatei'
+    )
+
+    # Variante A: Direkt den RViz2-Node mit der Konfiguration starten
+    rviz_node = Node(
+        package='rviz2',
+        executable='rviz2',
+        name='rviz2',
+        output='screen',
+        arguments=['-d', LaunchConfiguration('rviz_config_file')]
+    )
+
     # Declare the launch arguments
     declare_use_sim_time_cmd = DeclareLaunchArgument(
         'use_sim_time',

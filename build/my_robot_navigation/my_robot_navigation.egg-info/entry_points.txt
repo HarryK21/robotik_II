@@ -1,2 +1,3 @@
 [console_scripts]
 random_goals_node = my_robot_navigation.random_goals:main
+two_nodes_nav = my_robot_navigation.two_nodes_navigation:main

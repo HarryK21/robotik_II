@@ -1,0 +1,32 @@
+[0.654s] Invoking command in '/home/rss/robot_ws/src/my_robot_navigation': PYTHONPATH=/home/rss/robot_ws/build/my_robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_navigation build --build-base /home/rss/robot_ws/build/my_robot_navigation/build install --record /home/rss/robot_ws/build/my_robot_navigation/install.log --install-scripts $base/lib/my_robot_navigation --single-version-externally-managed install_data
+[0.826s] running egg_info
+[0.837s] writing ../../build/my_robot_navigation/my_robot_navigation.egg-info/PKG-INFO
+[0.838s] writing dependency_links to ../../build/my_robot_navigation/my_robot_navigation.egg-info/dependency_links.txt
+[0.838s] writing entry points to ../../build/my_robot_navigation/my_robot_navigation.egg-info/entry_points.txt
+[0.838s] writing requirements to ../../build/my_robot_navigation/my_robot_navigation.egg-info/requires.txt
+[0.838s] writing top-level names to ../../build/my_robot_navigation/my_robot_navigation.egg-info/top_level.txt
+[0.861s] reading manifest file '../../build/my_robot_navigation/my_robot_navigation.egg-info/SOURCES.txt'
+[0.861s] writing manifest file '../../build/my_robot_navigation/my_robot_navigation.egg-info/SOURCES.txt'
+[0.861s] running build
+[0.861s] running build_py
+[0.861s] copying my_robot_navigation/__init__.py -> /home/rss/robot_ws/build/my_robot_navigation/build/lib/my_robot_navigation
+[0.862s] copying my_robot_navigation/two_nodes_navigation.py -> /home/rss/robot_ws/build/my_robot_navigation/build/lib/my_robot_navigation
+[0.862s] copying my_robot_navigation/random_goals.py -> /home/rss/robot_ws/build/my_robot_navigation/build/lib/my_robot_navigation
+[0.862s] running install
+[0.866s] running install_lib
+[0.877s] copying /home/rss/robot_ws/build/my_robot_navigation/build/lib/my_robot_navigation/two_nodes_navigation.py -> /home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages/my_robot_navigation
+[0.877s] byte-compiling /home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages/my_robot_navigation/two_nodes_navigation.py to two_nodes_navigation.cpython-310.pyc
+[0.878s] running install_data
+[0.878s] copying resource/my_robot_navigation -> /home/rss/robot_ws/install/my_robot_navigation/share/ament_index/resource_index/packages
+[0.878s] copying package.xml -> /home/rss/robot_ws/install/my_robot_navigation/share/my_robot_navigation
+[0.878s] copying launch/robot_nav.launch.py -> /home/rss/robot_ws/install/my_robot_navigation/share/my_robot_navigation/launch
+[0.878s] copying config/nav2_params.yaml -> /home/rss/robot_ws/install/my_robot_navigation/share/my_robot_navigation/config
+[0.878s] creating /home/rss/robot_ws/install/my_robot_navigation/share/my_robot_navigation/rviz
+[0.878s] running install_egg_info
+[0.890s] removing '/home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages/my_robot_navigation-0.0.0-py3.10.egg-info' (and everything under it)
+[0.890s] Copying ../../build/my_robot_navigation/my_robot_navigation.egg-info to /home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages/my_robot_navigation-0.0.0-py3.10.egg-info
+[0.891s] running install_scripts
+[0.988s] Installing random_goals_node script to /home/rss/robot_ws/install/my_robot_navigation/lib/my_robot_navigation
+[0.988s] Installing two_nodes_nav script to /home/rss/robot_ws/install/my_robot_navigation/lib/my_robot_navigation
+[0.988s] writing list of installed files to '/home/rss/robot_ws/build/my_robot_navigation/install.log'
+[1.007s] Invoked command in '/home/rss/robot_ws/src/my_robot_navigation' returned '0': PYTHONPATH=/home/rss/robot_ws/build/my_robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rss/robot_ws/install/my_robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_navigation build --build-base /home/rss/robot_ws/build/my_robot_navigation/build install --record /home/rss/robot_ws/build/my_robot_navigation/install.log --install-scripts $base/lib/my_robot_navigation --single-version-externally-managed install_data
